@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Instrument Serif", serif;
+  --font-body: "Inter", sans-serif;
+  --shadow-dashboard: 0 25px 80px -12px rgba(0, 0, 0, 0.08), 0 0 0 1px rgba(0, 0, 0, 0.06);
+
+  --color-background: hsl(120 12% 98.5%);
+  --color-foreground: hsl(210 14% 17%);
+  --color-primary: hsl(210 14% 17%);
+  --color-primary-foreground: hsl(0 0% 100%);
+  --color-secondary: hsl(120 8% 96%);
+  --color-secondary-foreground: hsl(0 0% 9%);
+  --color-muted: hsl(120 8% 96%);
+  --color-muted-foreground: hsl(184 5% 55%);
+  --color-accent: hsl(239 84% 67%);
+  --color-accent-foreground: hsl(0 0% 100%);
+  --color-border: hsl(120 8% 90%);
+  --color-ring: hsl(239 84% 67%);
+  
+  --radius-lg: 0.5rem;
+}
+
+:root {
+  --font-display: 'Instrument Serif', serif;
+  --font-body: 'Inter', sans-serif;
+  --shadow-dashboard: 0 25px 80px -12px rgba(0, 0, 0, 0.08), 0 0 0 1px rgba(0, 0, 0, 0.06);
+  --background: hsl(120 12% 98.5%);
+  --foreground: hsl(210 14% 17%);
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+/* Custom styles */
+.white-space-pre-line {
+  white-space: pre-line;
+}

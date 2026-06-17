@@ -1,0 +1,6 @@
+{
+  "name": "Clove Leaf Nutrient Deficiency Detector",
+  "description": "An elegant AI-powered diagnostic hub to identify clover leaf nutrient deficiencies using GCN models and Gemini advice.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
