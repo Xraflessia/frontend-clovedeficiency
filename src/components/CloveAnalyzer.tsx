@@ -144,12 +144,10 @@ export default function CloveAnalyzer({
     try {
       const formData = new FormData();
       formData.append("file", file);
-
+      
       const targetUrl = useManualEndpoint && endpointUrl
         ? endpointUrl
-        : import.meta.env?.VITE_API_URL 
-          ? `${import.meta.env.VITE_API_URL}/predict`
-          : "https://xrafel-clove-leaf-backend.hf.space/predict";
+        : "https://xrafel-clove-leaf-backend.hf.space/predict";
 
       const response = await fetch(targetUrl, {
         method: "POST",

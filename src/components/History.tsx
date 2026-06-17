@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { History as HistoryIcon, AlertCircle, Loader2 } from "lucide-react";
+import { History as HistoryIcon, AlertCircle, Loader2, FileImage } from "lucide-react";
 
 interface DatabaseHistoryItem {
   id: string;
